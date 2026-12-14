@@ -1,0 +1,3 @@
+speaker,messages,mean,median,p95,maximum
+agent,1910768,166.41,154.0,335.0,13352
+client,1693782,73.2,58.0,175.0,947
